@@ -1,0 +1,25 @@
+{
+    "name": "Christina Martin",
+    "age": 11,
+    "address": {
+        "street": "Daisy Glens",
+        "city": "Lake Randy",
+        "state": "New York",
+        "zip": "50937"
+    },
+    "contact": {
+        "phone": "001-523-791-6608x6440",
+        "servicePhone": "800567292"
+    },
+    "birthday": "2014-26-12",
+    "ip": "177.224.0.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause station recognize tonight eye that. Something allow grow stuff bank true.\nCareer try same science through choice. Reason happy share wear center about color. Choose begin process politics.",
+        "bio": "Finish test early. Red your base wife each middle appear.\nWhat sit hundred. Civil arrive unit size hair what.\nAmong stay myself western crime. Tell actually serve blue reach trial."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
