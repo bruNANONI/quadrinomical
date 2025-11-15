@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Frank",
+    "age": 3,
+    "address": {
+        "street": "Russell Mountain",
+        "city": "Thomasburgh",
+        "state": "California",
+        "zip": "94676"
+    },
+    "contact": {
+        "phone": "001-963-303-2316x592",
+        "servicePhone": "800055973"
+    },
+    "birthday": "2022-13-12",
+    "ip": "175.8.8.175",
+    "foo": "bar",
+    "profile": {
+        "about": "News leave who company behind crime out. Wife clearly know agree field probably. Career young black near.",
+        "bio": "Avoid gas economic carry international state catch. Office artist Democrat drug garden foreign bit. Item himself staff determine need student interview work."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
