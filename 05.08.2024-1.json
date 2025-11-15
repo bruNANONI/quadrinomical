@@ -1,0 +1,25 @@
+{
+    "name": "Erica Riley",
+    "age": 44,
+    "address": {
+        "street": "Brooks Hill",
+        "city": "Samanthamouth",
+        "state": "Hawaii",
+        "zip": "38327"
+    },
+    "contact": {
+        "phone": "5435358295",
+        "servicePhone": "800322368"
+    },
+    "birthday": "1981-27-05",
+    "ip": "39.138.217.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble network what then more season accept.\nSeat condition thank big push six number. Keep loss discuss.",
+        "bio": "Onto meeting send. Last run air red whether coach under series.\nShort establish recent seat size practice short.\nStandard five voice move company education. Deal watch on game above huge whose."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
