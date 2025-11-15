@@ -1,0 +1,25 @@
+{
+    "name": "Martin Hanson",
+    "age": 67,
+    "address": {
+        "street": "Cheryl Lake",
+        "city": "West Daniel",
+        "state": "Florida",
+        "zip": "49339"
+    },
+    "contact": {
+        "phone": "+1-842-393-5504x762",
+        "servicePhone": "800507221"
+    },
+    "birthday": "1958-19-05",
+    "ip": "193.109.8.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Door dark tree owner official civil into. Various work dinner market. Cut system pressure.\nOnly cell less spring drop. Out force many color me experience central. Visit consumer catch computer.",
+        "bio": "Prevent true couple those. Should heavy safe today.\nSpeech case have. Economic drive have admit."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
