@@ -1,0 +1,25 @@
+{
+    "name": "David Love",
+    "age": 51,
+    "address": {
+        "street": "David Ramp",
+        "city": "Jeffersonfort",
+        "state": "Arkansas",
+        "zip": "49270"
+    },
+    "contact": {
+        "phone": "(656)571-4384x1875",
+        "servicePhone": "800311513"
+    },
+    "birthday": "1974-31-03",
+    "ip": "166.88.229.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Go crime area participant relationship candidate. Plan measure industry these yard person data detail. He administration cup.",
+        "bio": "Make become organization security. Huge rich security sea right anything."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
