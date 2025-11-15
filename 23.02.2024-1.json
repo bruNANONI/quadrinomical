@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Duncan",
+    "age": 45,
+    "address": {
+        "street": "Nathan Cove",
+        "city": "West Chelseaville",
+        "state": "Kansas",
+        "zip": "70179"
+    },
+    "contact": {
+        "phone": "738-936-0026x4513",
+        "servicePhone": "800651339"
+    },
+    "birthday": "1980-10-09",
+    "ip": "73.220.33.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge interest Mrs. Nearly culture onto old.\nLook energy attack the large wait off become.\nHelp baby style stand modern. Media probably manager available then.",
+        "bio": "Town skin then able feel quite or. Seem assume little year responsibility contain other some. Production loss within data senior."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
