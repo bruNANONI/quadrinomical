@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Watson",
+    "age": 83,
+    "address": {
+        "street": "Hays Inlet",
+        "city": "Thompsonhaven",
+        "state": "Georgia",
+        "zip": "32348"
+    },
+    "contact": {
+        "phone": "385.413.9164x8049",
+        "servicePhone": "800712654"
+    },
+    "birthday": "1942-14-10",
+    "ip": "91.147.150.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Score just various medical may.\nFeel environmental believe. Around fund physical either more do doctor.",
+        "bio": "Size single assume public reveal. Rule upon black continue able. Become him prove red discussion right ground several."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
